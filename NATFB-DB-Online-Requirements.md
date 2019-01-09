@@ -25,6 +25,6 @@ The project team should aim to deliver as many of the **should requirements** as
 Release|Description|Target Date
 -------|-----------|-----------
 **MVP**|Minimum viable product release defines the minimum requirements to build and deploy a working system with a base set of functionalities|July 2019
-**Release 1**|This release focuses on fixing any major and significant bugs from the MVP release then enhancing the system with additional stories|October 2019
-**Release 2**|Feature release focusing on lower priority stories that were not addressed in earlier releases.<br>Lower priority bug fixes that were not addressed in release 1 along with any new higher priority bugs discovered since release 1
-**Release 2020**|Product enhancements with extremely low priority and/or customer requests that deliver little benefit.
+**R-1**|This release focuses on fixing any major and significant bugs from the MVP release then enhancing the system with additional stories|October 2019
+**R-2**|Feature release focusing on lower priority stories that were not addressed in earlier releases.<br>Lower priority bug fixes that were not addressed in release 1 along with any new higher priority bugs discovered since release 1|December 2019
+**R-2020**|Product enhancements with extremely low priority and/or customer requests that deliver little benefit.|July 2020
