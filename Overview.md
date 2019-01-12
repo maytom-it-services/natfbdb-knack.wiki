@@ -10,11 +10,11 @@
 *MoSCoW* as a prioritisation method is used to decide which requirements to complete first, which must come later and which to exclude.
 Unlike a numbering system for setting priorities, the words mean something and make it easier to discuss what's important. The **must requirements** need to provide a coherent solution, and alone lead to project success.
 The must requirements are non-negotiable. Failure to deliver even one of them will likely mean the project has failed.
-The project team should aim to deliver as many of the **should requirements** as possible. Could and would requirements should be considered nice to have and do not affect the overall success of the project. Could requirements must be deemed the first to go if the project timeline or budget comes under pressure.
-**M** - Must have this requirement to meet the business needs
-**S** - Should have this requirement if possible, but project success does not rely on it
-**C** - Could have this requirement if it does not affect anything else on the project
-**W** - Would like to have this requirement later, but delivery won't be this time
+The project team should aim to deliver as many of the **should requirements** as possible. Could and would requirements should be considered nice to have and do not affect the overall success of the project. Could requirements must be deemed the first to go if the project timeline or budget comes under pressure.<br><br>
+**M** - Must have this requirement to meet the business needs<br>
+**S** - Should have this requirement if possible, but project success does not rely on it<br>
+**C** - Could have this requirement if it does not affect anything else on the project<br>
+**W** - Would like to have this requirement later, but delivery won't be this time<br>
 
 ## Release Plan
 
